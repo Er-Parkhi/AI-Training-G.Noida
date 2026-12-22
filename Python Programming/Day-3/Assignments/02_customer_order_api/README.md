@@ -6,7 +6,7 @@
    ```sql
    CREATE DATABASE customer_db;
    ```
-3. Check that the `.env` file has your MySQL connection details. It is local-only and should not be committed.
+3. Copy `.env.example` to `.env` and set your MySQL connection details. Keep `.env` local; it should not be committed.
 4. Open a terminal in this project folder and install the packages:
    ```powershell
    python -m venv .venv
