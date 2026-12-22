@@ -1,0 +1,2 @@
+total_raw_records,exact_duplicate_records,records_after_duplicate_removal,valid_records,rejected_records,database_records_inserted,etl_execution_seconds,data_quality_percentage
+50,3,47,33,14,0,2.02,70.21

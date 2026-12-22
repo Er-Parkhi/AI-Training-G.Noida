@@ -1,0 +1,20 @@
+salary_id,employee_id,basic_salary,bonus,deduction,salary_date,rejection_reason
+S005,E105,65000,5000,4000,2026-11-30,Employee does not exist or is invalid;
+S006,E106,-45000,6000,3000,,Employee does not exist or is invalid;Invalid basic salary;Deduction exceeds gross salary;Invalid salary date;
+S007,E107,80000,8000,5000,2026-11-30,Employee does not exist or is invalid;
+S008,E108,60000,5000,2000,2026-11-30,Employee does not exist or is invalid;
+S009,E999,70000,7000,4000,2026-11-30,Employee does not exist or is invalid;
+S010,E109,,5000,2000,2026-11-30,Employee does not exist or is invalid;Invalid basic salary;
+S001,E101,75000,10000,5000,2026-11-30,Duplicate salary ID;
+S013,E112,104000,7000,3000,2026-11-30,Employee does not exist or is invalid;
+S014,E113,,10000,4000,2026-11-30,Invalid basic salary;
+S017,E116,110000,11000,4000,2026-11-30,Employee does not exist or is invalid;
+S018,E117,54000,-500,6000,2026-11-30,Invalid bonus;
+S021,E120,56000,0,3000,2026-11-30,Employee does not exist or is invalid;
+S022,E121,45000,14000,,2026-11-30,Invalid deduction;
+S026,E125,60000,12000,7000,,Employee does not exist or is invalid;Invalid salary date;
+S031,E999,68000,3000,7000,2026-11-30,Employee does not exist or is invalid;
+S036,E135,108000,5000,999999,2026-11-30,Employee does not exist or is invalid;Deduction exceeds gross salary;
+S041,E140,89000,0,5000,2026-11-30,Employee does not exist or is invalid;
+BAD,E145,78000,8000,3000,2026-11-30,salary does not exist or is invalid;Employee does not exist or is invalid;
+S048,E147,110000,2000,2000,2026-11-30,Duplicate salary ID;

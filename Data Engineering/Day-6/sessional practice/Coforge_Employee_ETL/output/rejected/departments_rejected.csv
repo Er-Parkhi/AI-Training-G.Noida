@@ -1,0 +1,12 @@
+department_id,department_name,location,department_budget,rejection_reason
+D05,Human Resources,,2000000,Missing location;
+D06,Cloud Engineering,Pune,-500000,Invalid department budget;
+D02,Artificial Intelligence,Pune,6000000,Duplicate department ID;
+D07,,Hyderabad,3500000,Missing department name;
+D12,Finance 12,Noida,,Invalid department budget;
+BAD,Platform 15,Hyderabad,3400000,invalid department id;
+D19,Finance 19,,3700000,Missing location;
+D25,Finance 25,Noida,,Invalid department budget;
+D32,,Hyderabad,6000000,Missing department name;
+D40,Operations 40,Pune,0,Invalid department budget;
+D48,Security 48,Pune,3500000,Duplicate department ID;

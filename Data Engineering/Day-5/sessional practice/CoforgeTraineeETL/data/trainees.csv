@@ -1,0 +1,12 @@
+trainee_id,trainee_name,email,city,batch,joining_date,python_marks,sql_marks,fastapi_marks,attendance,assignment_marks
+TR001, rahul sharma ,rahul@example.com,noida,B1,01-12-2026,85,90,80,95,88
+TR002,PRIYA SINGH,PRIYA@example.com,NOIDA,b1,2026/12/01,90,85,92,98,95
+TR003,Amit Kumar,amit@example.com,Delhi,B2,01 Dec 2026,75,,70,85,80
+TR004,Neha Gupta,nehagmail.com,Pune,B2,2026-12-01,80,85,90,90,85
+TR005,Karan Verma,karan@example.com, pune ,B1,2026-12-01,110,70,80,90,75
+TR001, rahul sharma ,rahul@example.com,noida,B1,01-12-2026,85,90,80,95,88
+TR006,Anjali Singh,anjali@example.com,Delhi,B2,2026-12-01,88,92,85,96,90
+TR007,Rohit Jain,rohit@example.com,,B1,2026-12-01,55,60,58,70,65
+TR008,Simran Kaur,simran@example.com,Noida,B2,Invalid,85,90,88,95,92
+TR009,Vikas Kumar,vikas@example.com,Delhi,B1,2026-12-01,45,50,40,65,55
+TR010,Pooja Sharma,pooja@example.com,Pune,B2,2026-12-01,95,92,96,99,98

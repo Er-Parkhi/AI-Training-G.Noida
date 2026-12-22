@@ -1,0 +1,15 @@
+request_id,resident_name,tower,flat_number,email,mobile,maintenance_category,priority,request_datetime,completion_datetime,status,maintenance_cost,paid_amount,resident_rating,rejection_reason
+MR004,Unknown Resident,B,104,resident4@example.com,9000000004,Water Supply,Low,2026-11-05 13:00:00,,In Progress,,0.0,,Missing or invalid maintenance cost
+MR005,Priya Singh,C,105,resident5@example.com,9000000005,Plumbing,High,2026-11-15 10:30:00,,In Progress,-500.0,0.0,,Negative maintenance cost; Paid amount is greater than maintenance cost
+MR006,Ravi Verma,B,106,resident6@example.com,9000000006,Electrical,Medium,2026-11-10 10:00:00,2026-11-09 10:00:00,Completed,1200.0,1200.0,1.0,Completion datetime is before request datetime
+MR007,Priya Singh,A,107,resident7@example.com,9000000007,Plumbing,High,2026-11-08 16:00:00,,In Progress,,0.0,,Missing or invalid maintenance cost
+MR008,Meera Joshi,,,resident8@example.com,9000000008,Elevator,High,2026-11-09 09:00:00,,In Progress,500.0,0.0,,Invalid or missing tower; Missing flat number
+MR009,Anil Jain,C,109,resident9@example.com,9000000009,Water Supply,Low,,2026-11-11 19:00:00,Completed,500.0,500.0,3.0,Invalid or missing request datetime
+MR010,Neha Gupta,A,110,resident10@example.com,9000000010,Plumbing,Low,2026-11-11 11:00:00,,Open,500.0,900.0,,Paid amount is greater than maintenance cost
+,Amit Sharma,B,111,resident11@example.com,9000000011,Plumbing,Medium,2026-11-12 12:00:00,,In Progress,1200.0,0.0,,Missing request_id
+MR012,Meera Joshi,C,112,resident12@example.com,9000000012,,Medium,2026-11-13 13:00:00,2026-11-15 01:00:00,Completed,1500.0,1500.0,3.0,Unknown or missing maintenance category
+MR015,Priya Singh,D,115,resident15@example.com,9000000015,Security,Low,2026-11-16 16:00:00,,Completed,750.0,750.0,,Completed request has no completion datetime
+MR019,Ravi Verma,B,119,resident19@example.com,9000000019,Electrical,Low,2026-11-20 12:00:00,,,750.0,0.0,,Unknown or missing status
+MR021,Priya Singh,A,121,resident21@example.com,9000000021,Plumbing,High,,2026-11-24 11:00:00,Completed,,2500.0,2.0,Missing or invalid maintenance cost; Invalid or missing request datetime
+MR026,Neha Gupta,A,126,resident26@example.com,9000000026,Water Supply,Medium,2026-11-02 11:00:00,,Open,2500.0,-100.0,,Negative paid amount
+MR028,Ravi Verma,D,128,resident28@example.com,9000000028,Plumbing,High,2026-11-04 13:00:00,,Completed,2500.0,0.0,,Completed request has no completion datetime

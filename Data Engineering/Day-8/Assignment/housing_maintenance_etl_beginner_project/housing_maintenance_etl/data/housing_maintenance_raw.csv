@@ -1,0 +1,51 @@
+﻿request_id,resident_name,tower,flat_number,email,mobile,maintenance_category,priority,request_datetime,completion_datetime,status,maintenance_cost,paid_amount,resident_rating
+MR001,  amit sharma  ,a,101,resident1@example.com,9000000001,PLUMBING,HIGH,2026-11-02 10:00,,Open,"1,200",0,
+MR002,NEHA GUPTA,A,102,resident2@example.com,9000000002, electrical ,Medium,2026-11-03 11:00,,in-progress,₹750,0,
+MR003,Amit Sharma,B,103,invalid-email,12345,Electrical,Low,2026-11-04 12:00,2026-11-05 15:00,Completed,500,500,7
+MR004,,B,104,resident4@example.com,9000000004,Water Supply,Low,2026-11-05 13:00,,In Progress,N/A,0,
+MR005,Priya Singh,C,105,resident5@example.com,9000000005,Plumbing,High,15/11/2026 10:30,,In Progress,-500,0,
+MR006,Ravi Verma,B,106,resident6@example.com,9000000006,Electrical,Medium,2026-11-10 10:00,2026-11-09 10:00,Completed,1200,1200,1
+MR007,Priya Singh,A,107,resident7@example.com,9000000007,plumb,urgent,2026-11-08 16:00,,In Progress,abc,0,
+MR008,Meera Joshi,,,resident8@example.com,9000000008,Elevator,High,2026-11-09 09:00,,In Progress,500,0,
+MR009,Anil Jain,C,109,resident9@example.com,9000000009,Water Supply,Low,invalid date,2026-11-11 19:00,Completed,500,500,3
+MR010,Neha Gupta,A,110,resident10@example.com,9000000010,Plumbing,Low,2026-11-11 11:00,,Open,500,900,
+,Amit Sharma,B,111,resident11@example.com,9000000011,Plumbing,Medium,2026-11-12 12:00,,In Progress,1200,0,
+MR012,Meera Joshi,C,112,resident12@example.com,9000000012,,,2026-11-13 13:00,2026-11-15 01:00,Completed,1500,1500,3
+MR013,Meera Joshi,C,113,resident13@example.com,9000000013,Water Supply,Low,2026-11-14 14:00,,pending,750,,
+MR014,  Ravi   Verma ,B,114,resident14@example.com,9000000014,Elevator,Low,Nov 18 2026 09:00,,Open,2500,0,
+MR015,Priya Singh,D,115,resident15@example.com,9000000015,Security,Low,2026-11-16 16:00,,completed,750,750,bad
+MR016,Meera Joshi,C,116,resident16@example.com,9000000016,Plumbing,High,2026-11-17 09:00,,Open, 2500.50 ,₹500,
+MR017,Priya Singh,C,117,resident17@example.com,+91 98765-43210,Plumbing,High,2026-11-18 10:00,,In Progress,1200,0,
+MR018,Meera Joshi,D,118,resident18@example.com,9000000018,Water-Supply,low,2026-11-19 11:00,2026-11-21 05:00,Completed,750,750,4
+MR019,Ravi Verma,B,119,resident19@example.com,9000000019,Electrical,Low,2026-11-20 12:00,,UNKNOWN,750,0,
+MR020,Priya Singh,D,120,resident20@example.com,9000000020,Security,High,2026-11-21 13:00,,Open,2500,0,-1
+MR021,Priya Singh,A,121,resident21@example.com,9000000021,Plumbing,High,,2026-11-24 11:00,Completed,,2500,2
+MR022,Meera Joshi,Tower B,122,resident22@example.com,9000000022,ELECTRICITY,High,2026-11-23 15:00,,In Progress,750,0,
+MR023,Anil Jain,D,123, RESIDENT23@EXAMPLE.COM ,9000000023,Elevator,Medium,2026-11-24 16:00,,Open,1500,0,
+MR024,Meera Joshi,C,124,resident24@example.com,9000000024,Water Supply,Medium,2026-11-25 09:00,2026-11-27 09:00,Completed,"2,500","1,000",1
+MR025,Priya@ Singh,B,125,resident25@example.com,9000000025,Housekeeping,High,2026-11-01 10:00,,In Progress,1200,0,
+MR026,Neha Gupta,A,126,resident26@example.com,9000000026,Water Supply,Medium,2026-11-02 11:00,,Open,2500,-100,
+MR027,Ravi Verma,B,127,resident27@example.com,9000000027,Elevator,MEDIUM,2026-11-03 12:00,2026-11-05 15:00,Completed,750,750,1
+MR028,Ravi Verma,D,128,resident28@example.com,9000000028,Plumbing,High,2026-11-04 13:00,, closed ,2500,0,
+MR029,Neha Gupta,A,129,resident29@example.com,9000000029,Electrical,Low,2026-11-05 14:00,30/11/2026 12:00,Open,1200,0,
+MR030,Meera Joshi,D,130,resident30@example.com,9000000030,Plumbing,Low,2026-11-06 15:00,2026-11-08 21:00,Completed,500,500,
+MR031,Meera Joshi,D,131,resident31@example.com,9000000031,Elevator,High,2026-11-07 16:00,,In Progress,750,0,
+MR032,Anil Jain,D,132,resident32@example.com,9000000032,Electrical,Low,2026-11-08 09:00,,Open,2500,0,
+MR033,Priya Singh,C,133,resident33@example.com,9000000033,Housekeeping,Low,2026-11-09 10:00,2026-11-11 19:00,Completed,1200,1200,4
+MR034,Neha Gupta,B,134,resident34@example.com,9000000034,Plumbing,Medium,2026-11-10 11:00,,Open,500,0,
+MR035,Anil Jain,B,135,resident35@example.com,9000000035,Elevator,High,2026-11-11 12:00,,Open,2500,0,
+MR036,Meera Joshi,A,136,resident36@example.com,9000000036,Electrical,High,2026-11-12 13:00,2026-11-15 01:00,Completed,500,500,1
+MR037,Amit Sharma,B,137,resident37@example.com,9000000037,Security,Low,2026-11-13 14:00,,In Progress,1200,0,
+MR038,Anil Jain,B,138,resident38@example.com,9000000038,Water Supply,Low,2026-11-14 15:00,,In Progress,750,0,
+MR039,Priya Singh,D,139,resident39@example.com,9000000039,Electrical,High,2026-11-15 16:00,2026-11-18 07:00,Completed,750,750,1
+MR040,Ravi Verma,D,140,resident40@example.com,9000000040,Housekeeping,Medium,2026-11-16 09:00,,Open,1500,0,
+MR041,Amit Sharma,D,141,resident41@example.com,9000000041,Water Supply,Medium,2026-11-17 10:00,,Open,500,0,
+MR042,Neha Gupta,B,142,resident42@example.com,9000000042,Elevator,Medium,2026-11-18 11:00,2026-11-21 05:00,Completed,750,750,2
+MR043,Neha Gupta,C,143,resident43@example.com,9000000043,Housekeeping,High,2026-11-19 12:00,,Open,1500,0,
+MR044,Anil Jain,A,144,resident44@example.com,9000000044,Plumbing,Low,2026-11-20 13:00,,Open,1500,0,
+MR045,Neha Gupta,B,145,resident45@example.com,9000000045,Housekeeping,Medium,2026-11-21 14:00,2026-11-24 11:00,Completed,500,500,4
+MR046,Priya Singh,A,146,resident46@example.com,9000000046,Electrical,Medium,2026-11-22 15:00,,Open,750,0,
+MR047,Ravi Verma,D,147,resident47@example.com,9000000047,Security,Medium,2026-11-23 16:00,,In Progress,1500,0,
+MR001,  amit sharma  ,a,101,resident1@example.com,9000000001,PLUMBING,HIGH,2026-11-02 10:00,,Open,"1,200",0,
+MR009,Anil Jain,C,109,resident9@example.com,9000000009,Water Supply,Low,invalid date,2026-11-11 19:00,Completed,500,500,3
+MR013,Meera Joshi,C,113,resident13@example.com,9000000013,Water Supply,Low,2026-11-14 14:00,,pending,750,,

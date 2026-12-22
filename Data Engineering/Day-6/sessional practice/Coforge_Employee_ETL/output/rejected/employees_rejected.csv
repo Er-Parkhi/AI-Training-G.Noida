@@ -1,0 +1,16 @@
+employee_id,employee_name,department_id,gender,joining_date,experience,rejection_reason
+E105,,D02,Female,2023-08-20,3,Missing employee name;
+E106,Rohan Verma,D04,Male,,-2,invalid joining date;invalid experience;
+E107,Neha Jain,D99,Female,2022-10-05,4,department does not exist or is invalid;
+E101,Rahul Sharma,D01,Male,2022-01-15,4,Duplicate employee ID;
+E108,Karan Mehta,D03,Male,2023-12-04,,invalid experience;
+E109,Pooja Gupta,D02,Female,2021-11-15,,invalid experience;
+E112,Isha Sharma,D04,Female,2021-06-15,-3,invalid experience;
+E116,Ravi Verma,D08,unknown,2022-05-15,3,Invalid gender;
+EMP20,Dev Jain,D02,Male,2024-03-20,8,Invalid employee Id;
+E125,Ananya Sharma,D09,Female,,1,invalid joining date;
+E130,Arjun Sharma,D99,Male,2024-03-20,6,department does not exist or is invalid;
+E135,,D01,Female,2022-05-15,7,Missing employee name;
+E140,Vikram Singh,D01,Male,2024-03-20,,invalid experience;
+E145,Dev Jain,D06,Male,2021-06-15,3,department does not exist or is invalid;
+E148,Dev Gupta,D09,Male,2022-05-15,3,Duplicate employee ID;
