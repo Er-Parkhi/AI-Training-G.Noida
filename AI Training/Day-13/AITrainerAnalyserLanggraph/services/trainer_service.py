@@ -64,11 +64,21 @@ def evaluate_trainer(request: TrainerRequest) -> TrainerResponse:
     formatted_topics = ", ".join(request.trainer_topic)
     formatted_feedback = "\n".join(f"- {comment}" for comment in request.trainer_feedback)
 
+    def format_list_hint(values: list[str] | None) -> str:
+        return "\n".join(f"- {value}" for value in values) if values else "Not provided"
+
     result = chain.invoke({
         "trainer_id": request.trainer_id,
         "trainer_name": request.trainer_name,
         "trainer_topic": formatted_topics,
         "trainer_rating": request.trainer_rating,
         "trainer_feedback": formatted_feedback,
+        "sentiment_hint": request.sentiment or "Not provided",
+        "performance_level_hint": request.performance_level or "Not provided",
+        "strengths_hint": format_list_hint(request.strengths),
+        "improvement_areas_hint": format_list_hint(request.improvement_areas),
+        "recommendations_hint": format_list_hint(request.recommendations),
+        "overall_summary_hint": request.overall_summary or "Not provided",
+        "action_taken_hint": format_list_hint(request.action_taken),
     })
     return TrainerResponse.model_validate(result)

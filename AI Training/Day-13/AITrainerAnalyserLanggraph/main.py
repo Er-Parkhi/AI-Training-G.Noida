@@ -1,6 +1,6 @@
 from fastapi import FastAPI, HTTPException
 
-from models.trainer_model import TrainerRequest
+from models.trainer_model import TrainerAnalysisResponse, TrainerRequest
 from services.trainer_service import LLMConfigurationError
 from workflows.trainer_workflow import trainer_app
 
@@ -19,7 +19,7 @@ def health_endpoint():
     return {"status": "ok...working"}
 
 
-@app.post("/analyze-trainer")
+@app.post("/analyze-trainer", response_model=TrainerAnalysisResponse)
 def analyze_trainer_endpoint(payload: TrainerRequest):
     try:
         final_state = trainer_app.invoke({
