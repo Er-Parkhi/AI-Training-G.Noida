@@ -1,0 +1,101 @@
+retailer_id,retailer_name,retailer_type,city,state,region,contact_number,registration_date,status
+R001,Fresh Mart,Supermarket,Delhi,Delhi,North,1200000001,2018-11-22,Active
+R002,City Retail,Retailer,Mumbai,Maharashtra,West,1200000002,2023-03-17,Active
+R003,National Traders,Distributor,Pune,Maharashtra,West,1200000003,2018-12-04,Active
+R004,Smart Bazaar,Supermarket,Bengaluru,Karnataka,South,1200000004,2021-01-19,Active
+R005,Eastern Stores,Retailer,Kolkata,West Bengal,East,1200000005,2023-10-21,Active
+R006,Urban Distributors Noida 1,Supermarket,Noida,Uttar Pradesh,North,1200000006,2018-02-05,Active
+R007,Unity Retail Jaipur 1,Retailer,Jaipur,Rajasthan,North,1200000007,2018-06-03,Active
+R008,Metro Retail Lucknow 1,Distributor,Lucknow,Uttar Pradesh,North,1200000008,2018-08-10,Active
+R009,Lotus Supermarket Ahmedabad 1,Retailer,Ahmedabad,Gujarat,West,1200000009,2023-04-19,Active
+R010,Classic Market Surat 1,Retailer, surat ,Gujarat,WEST,1200000010,2022-03-27,Active
+R011,Golden Stores Chennai 1,Supermarket,Chennai,Tamil Nadu,South,1200000011,2018-02-27,Active
+R012,Silver Supermarket Hyderabad 1,Distributor,Hyderabad,Telangana,South,1200000012,2022-07-30,Active
+R013,Sunrise Retail Kochi 1,Retailer,Kochi,Kerala,South,1200000013,2019-11-23,Active
+ r014 ,New Stores Bhubaneswar 1,Distributor,Bhubaneswar,Odisha,East,1200000014,2022-04-09,Active
+R015,Central Distributors Patna 1,Distributor,Patna,Bihar,East,1200000015,2019-12-22,Active
+R016, Prime Grocers Guwahati 1  ,Distributor,Guwahati,Assam,East,1200000016,2021-10-18,Active
+R017,Classic Traders Chandigarh 1,Supermarket,Chandigarh,Chandigarh,North,1200000017,2018-04-29,Active
+R018,Golden Distributors Nagpur 1,Distributor,Nagpur,Maharashtra,West,1200000018,2018-09-15,Active
+R019,Silver Market Mysuru 1,Retailer,Mysuru,Karnataka,South,1200000019,2023-01-09,Active
+R020,Silver Distributors Ranchi 1,Distributor, ranchi ,Jharkhand,EAST,1200000020,2020-03-31,Active
+R021,Urban Supermarket Delhi 2,Distributor,Delhi,Delhi,North,1200000021,2021-10-20,Active
+R022,Unity Mart Mumbai 2,Distributor,Mumbai,Maharashtra,West,1200000022,2021-03-13,Active
+R023,Central Distributors Pune 2,Supermarket,Pune,Maharashtra,West,1200000023,2018-01-12,Active
+R024,Westend Retail Bengaluru 2, supermarket ,Bengaluru,Karnataka,South,1200000024,2022-04-15,Active
+R025,Silver Traders Kolkata 2,Retailer,Kolkata,West Bengal,East,1200000025,2019-04-14,Active
+R026,Westend Supermarket Noida 2,Distributor,Noida,Uttar Pradesh,North,1200000026,2023-07-15,Active
+R027,Sunrise Grocers Jaipur 2,Retailer,Jaipur,Rajasthan,North,1200000027,2023-10-29,Active
+R028,Westend Supermarket Lucknow 2,Retailer,Lucknow,Uttar Pradesh,North,1200000028,2021-06-25,Active
+R029,Silver Retail Ahmedabad 2,Distributor,Ahmedabad,Gujarat,West,1200000029,2022-11-02,Active
+R030,Sunrise Mart Surat 2,Retailer, surat ,Gujarat,WEST,1200000030,2024-08-25,Active
+R031,Central Supermarket Chennai 2,Distributor,Chennai,Tamil Nadu,South,1200000031,2023-08-15,Active
+R032,Westend Grocers Hyderabad 2,Supermarket,Hyderabad,Telangana,South,1200000032,2019-09-05,Active
+R033,Evergreen Retail Kochi 2,Supermarket,Kochi,Kerala,South,1200000033,2023-06-22,Active
+R034,Lotus Traders Bhubaneswar 2,Retailer,Bhubaneswar,Odisha,East,1200000034,2022-01-21,Active
+R035,Unity Stores Patna 2,Retailer,Patna, bihar ,East,1200000035,2023-01-10,Active
+R036,Star Traders Guwahati 2,Supermarket,Guwahati,Assam,East,1200000036,2018-06-14,Active
+R037,Prime Grocers Chandigarh 2,Distributor,Chandigarh,Chandigarh,North,1200000037,2018-04-22,Active
+R038,New Distributors Nagpur 2,Supermarket,Nagpur,Maharashtra,West,1200000038,2022-09-02,Active
+R039,Metro Mart Mysuru 2,Retailer,Mysuru,Karnataka,South,1200000039,2020-03-28,Active
+R040,Golden Stores Ranchi 2,Supermarket, ranchi ,Jharkhand,EAST,1200000040,2019-08-12,Active
+R041,Urban Grocers Delhi 3,Supermarket,Delhi,Delhi,North,1200000041,2019-06-02,Active
+R042,Star Grocers Mumbai 3,Distributor,Mumbai,Maharashtra,West,1200000042,2022-04-25,Active
+R043,Lotus Grocers Pune 3,Retailer,Pune,Maharashtra,West,1200000043,2018-06-09,Active
+R044,Star Traders Bengaluru 3,Retailer,Bengaluru,Karnataka,South,1200000044,2020-10-31,Active
+R045,Unity Mart Kolkata 3,Distributor,Kolkata,West Bengal,East,1200000045,2018-03-17,Active
+R046,Star Traders Noida 3,Supermarket,Noida,Uttar Pradesh,North,1200000046,2021-12-11,Active
+R047,Star Distributors Jaipur 3,Retailer,Jaipur,Rajasthan,North,1200000047,2020-12-03,Active
+R048,New Stores Lucknow 3,Retailer,Lucknow,Uttar Pradesh,North,1200000048,2020-10-26,Active
+R049,Galaxy Traders Ahmedabad 3,Distributor,Ahmedabad,Gujarat,West,1200000049,2022-04-09,Active
+R050,Golden Grocers Surat 3,Retailer, surat ,Gujarat,WEST,1200000050,2024-04-22,Active
+R051,Galaxy Distributors Chennai 3,Supermarket,Chennai,Tamil Nadu,South,1200000051,2021-05-07,Active
+R052,Central Distributors Hyderabad 3,Distributor,Hyderabad,Telangana,South,1200000052,2021-01-14,Active
+R053,Metro Retail Kochi 3,Retailer,Kochi,Kerala,South,1200000053,2022-03-05,Active
+R054,Metro Mart Bhubaneswar 3,Supermarket,Bhubaneswar,Odisha,East,1200000054,2018-11-17,Active
+R055,Unity Distributors Patna 3,Supermarket,Patna,Bihar,East,1200000055,2018-08-13,Active
+R056,Westend Supermarket Guwahati 3,Supermarket,Guwahati,Assam,East,1200000056,2019-06-11,Active
+R057,Lotus Distributors Chandigarh 3,Distributor,Chandigarh,Chandigarh,North,1200000057,2020-09-26,Active
+R058,Urban Stores Nagpur 3,Distributor,Nagpur,Maharashtra,West,1200000058,2020-07-28,Active
+R059,Evergreen Stores Mysuru 3,Retailer,Mysuru,Karnataka,South,1200000059,2023-03-30,Active
+R060,Central Grocers Ranchi 3,Retailer, ranchi ,Jharkhand,EAST,1200000060,2019-06-02,Active
+R061,Green Stores Delhi 4,Supermarket,Delhi,Delhi,North,1200000061,2023-04-20,Active
+R062,Lotus Grocers Mumbai 4,Retailer,Mumbai,Maharashtra,West,1200000062,2023-10-31,Active
+R063,Silver Supermarket Pune 4,Supermarket,Pune,Maharashtra,West,1200000063,2018-01-13,Active
+R064,Classic Mart Bengaluru 4,Supermarket,Bengaluru,Karnataka,South,1200000064,2018-04-08,Active
+R065,Unity Retail Kolkata 4,Supermarket,Kolkata,West Bengal,East,1200000065,2020-02-26,Active
+R066,New Market Noida 4,Supermarket,Noida,Uttar Pradesh,North,1200000066, 2024-07-22 ,Active
+R067,Unity Supermarket Jaipur 4,Supermarket,Jaipur,Rajasthan,North,1200000067,2023-07-24,Active
+R068,Urban Supermarket Lucknow 4,Supermarket,Lucknow,Uttar Pradesh,North,1200000068,2019-06-02,Active
+R069,Prime Distributors Ahmedabad 4,Retailer,Ahmedabad,Gujarat,West,1200000069,2023-05-24,Active
+R070,Star Retail Surat 4,Retailer, surat ,Gujarat,WEST,1200000070,2024-05-04,Active
+R071,Lotus Supermarket Chennai 4,Retailer,Chennai,Tamil Nadu,South,1200000071,2019-12-01,Active
+R072,Green Market Hyderabad 4,Retailer,Hyderabad,Telangana,South,1200000072,2023-09-15,Active
+R073,Sunrise Distributors Kochi 4,Distributor,Kochi,Kerala,South,1200000073,2021-10-28,Active
+R074,Metro Distributors Bhubaneswar 4,Retailer,Bhubaneswar,Odisha,East,1200000074,2019-02-28,Active
+R075,Urban Retail Patna 4,Supermarket,Patna,Bihar,East,1200000075,2022-07-29,Active
+R076,Silver Grocers Guwahati 4,Retailer,Guwahati,Assam,East,1200000076,2019-08-30,Active
+R077,Green Grocers Chandigarh 4,Distributor,Chandigarh,Chandigarh,North,1200000077,2019-07-02,Active
+R078,Metro Retail Nagpur 4,Retailer,Nagpur,Maharashtra,West,1200000078,2019-05-15,Active
+R079,Central Retail Mysuru 4,Supermarket,Mysuru,Karnataka,South,1200000079,2022-09-26,Active
+R080,Sunrise Retail Ranchi 4,Supermarket, ranchi ,Jharkhand,EAST,1200000080,2018-01-04,Active
+R081,Star Traders Delhi 5,Supermarket,Delhi,Delhi,North,1200000081,2018-01-16,Active
+R082,Urban Market Mumbai 5,Distributor,Mumbai,Maharashtra,West,1200000082,2024-04-22,Active
+R083,Green Grocers Pune 5,Distributor,Pune,Maharashtra,West,1200000083,2018-11-02,Active
+R084,Green Supermarket Bengaluru 5,Retailer,Bengaluru,Karnataka,South,1200000084,2019-12-21,Active
+R085,Lotus Retail Kolkata 5,Supermarket,Kolkata,West Bengal,East,1200000085,2024-06-02,Active
+R086,New Supermarket Noida 5,Supermarket,Noida,Uttar Pradesh,North,1200000086,2022-10-13,Active
+R087,Evergreen Grocers Jaipur 5,Retailer,Jaipur,Rajasthan,North,1200000087,2021-07-25,Active
+R088,New Mart Lucknow 5,Retailer,Lucknow,Uttar Pradesh,North,1200000088,2021-02-05,Active
+R089,Royal Supermarket Ahmedabad 5,Supermarket,Ahmedabad,Gujarat,West,1200000089,2018-01-30,Inactive
+R090,Classic Stores Surat 5,Distributor,Surat,Gujarat,West,1200000090,2021-11-16,Inactive
+R091,,Supermarket,Delhi,Delhi,North,1200000091,2018-11-22,Active
+R092,City Retail,Retailer,Mumbai,Maharashtra,West,12345,2023-03-17,Active
+R093,National Traders,Distributor,Pune,Maharashtra,Central,1200000093,2018-12-04,Active
+R094,Smart Bazaar,Supermarket,Bengaluru,Karnataka,South,1200000094,2025-02-30,Active
+R095,Eastern Stores,Retailer,,West Bengal,East,1200000095,2023-10-21,Active
+R096,Urban Distributors Noida 1,Supermarket,Noida,,North,1200000096,2018-02-05,Active
+R097,Unity Retail Jaipur 1,Retailer,Jaipur,Rajasthan,North,INVALID,2018-06-03,Active
+RET098,Metro Retail Lucknow 1,Distributor,Lucknow,Uttar Pradesh,North,1200000098,2018-08-10,Active
+R099,Lotus Supermarket Ahmedabad 1,Retailer,Ahmedabad,Gujarat,West,1200000099,,Active
+R001,Fresh Mart,Supermarket,Delhi,Delhi,North,1200000001,2018-11-22,Active
