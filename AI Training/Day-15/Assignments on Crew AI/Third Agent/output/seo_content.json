@@ -1,0 +1,49 @@
+{
+  "title": "Introduction to Agentic AI Explained | For Python Freshers",
+  "description": "Learn what Agentic AI is in simple English in this 10-minute educational video made for Python freshers. We explain how agentic AI can plan, use tools, take actions, observe results, and keep working toward a goal.\n\nIn this video, you’ll learn:\n- What Agentic AI means\n- How it is different from a normal chatbot\n- The core loop: think, act, observe, adjust\n- Real-world examples like travel planning, study assistants, and CSV analysis\n- Why Python is useful for building AI agents\n- Common misconceptions and safety basics\n\nTimestamps:\n00:00 - Hook: What if AI could do more than answer?\n00:45 - What is Agentic AI?\n01:45 - Why is it called “agentic”?\n02:45 - How Agentic AI works\n04:00 - Real-world examples\n05:15 - Why Python freshers should care\n06:30 - Common misconceptions\n07:45 - Safety and human-in-the-loop\n08:45 - Beginner takeaway\n09:30 - Recap and conclusion\n\nIf you are learning Python and want to understand how AI agents work, this beginner-friendly introduction is the perfect place to start.\n\n#AgenticAI #PythonForBeginners #AIAgents",
+  "seo_keywords": [
+    "introduction to agentic ai for python freshers educational video tutorial",
+    "learn introduction to agentic ai for python freshers educational video",
+    "introduction to agentic ai for python freshers educational video explained",
+    "introduction to agentic ai for python freshers educational video for beginners",
+    "what is agentic ai",
+    "agentic ai explained",
+    "agentic ai for beginners",
+    "ai agents explained",
+    "python ai agents",
+    "python for ai beginners",
+    "how agentic ai works",
+    "agentic ai tutorial",
+    "agentic ai in python",
+    "ai automation with python",
+    "human in the loop ai"
+  ],
+  "tags": [
+    "agentic ai",
+    "agentic ai explained",
+    "what is agentic ai",
+    "ai agents",
+    "ai agent tutorial",
+    "python freshers",
+    "python for beginners",
+    "python ai",
+    "python ai agents",
+    "ai automation",
+    "tool use in ai",
+    "llm agents",
+    "function calling",
+    "human in the loop",
+    "beginner ai tutorial"
+  ],
+  "hashtags": [
+    "#AgenticAI",
+    "#AIAgents",
+    "#PythonForBeginners",
+    "#PythonAI",
+    "#AIExplained",
+    "#MachineLearning",
+    "#ArtificialIntelligence",
+    "#TechEducation"
+  ],
+  "thumbnail_text": "WHAT IS AGENTIC AI?"
+}
