@@ -1,0 +1,27 @@
+COFORGE_HR pOLICY
+(FIctional Training document)
+
+1. Casual Leave Policy 
+Employees are eligible for 12 casual leaves anually 
+Leave approval must be approval by reporting manager 
+
+2. Sick leave policy 
+Emoloyees receive 10 sick leave anually 
+A medical certificate will be required for sick leave 
+for exceeding 3 consecutive days.
+
+3. Work From Home Policy 
+Eligible employee can work from home two days per week 
+subject to manager approval 
+
+4. Travel Reimbursement
+Employees travel for official bussiness may claim 
+eligible transportation and accomaodation expenses.
+Claims must be submitte with in 15days.
+
+5. Attendance Policy 
+Employees must complete 8 working hours per day excluding designated breaks.
+
+
+6. Training Policy 
+Employees are encouraged to complete mandatory technical training assigned by the organisation.
